@@ -13,7 +13,7 @@ function App() {
 
   const generateUI = async () => {
     try {
-      const res = await fetch("http://localhost:5000/generate", {
+      const res = await fetch("https://ui-generator-qgzf.onrender.com/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
